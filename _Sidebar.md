@@ -1,2 +1,2 @@
 - [Home](Home)
-  - [How to add custom Blocks](How-to-add-custom-Blocks)
+  - [Add custom Blocks](add-custom-Blocks)
