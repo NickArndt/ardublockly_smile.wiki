@@ -1,4 +1,4 @@
 - [Home](Home)
   - Modifications
-    - GUI Changes
-    - [Add custom Blocks](add-custom-Blocks)
+    - GUI changes (gui-changes)
+    - [Custom Blocks](custom-Blocks)
