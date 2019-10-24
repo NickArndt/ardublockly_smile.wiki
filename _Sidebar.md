@@ -1,4 +1,4 @@
 - [Home](Home)
   - Modifications
-    - [GUI changes] (gui-changes)
+    - [GUI changes](gui-changes)
     - [Custom Blocks](custom-Blocks)
