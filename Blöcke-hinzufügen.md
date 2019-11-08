@@ -1,8 +1,8 @@
 Neue Blöcke zu erstellen ist in drei Schritte unterteilt:
 
-* **Block definieren:** Dazu gehören Form, Verbindungen, Felder, etc.
-* **Codegenerator anlegen:** Um den Arduino-Code für den neuen Block zu generieren, gehen Sie wie folgt vor
-* **Block einbinden:** Fügen Sie den Block in die Ardublockly Toolbox ein.
+* **Block definieren:** Definiert die Form, Verbindungen, Felder, etc. des neuen Blocks
+* **Codegenerator anlegen:** Generiert den Arduino-Code für den neuen Block
+* **Block einbinden:** Einbinden des Blocks in die Ardublockly-Toolbox
 
 
 WTF Block?!? Drei Dateien:
