@@ -1,4 +1,4 @@
-# SMILE-Blöcke
+# Eigene SMILE-Blöcke
 
 Die standardmäßig in Ardublockly vorhandenen Blöcke wurden für die Umsetzung der Smile-Workshops um eigene Blöcke erweitert: 
 - Caseswitch in der Logik-Kategorie
