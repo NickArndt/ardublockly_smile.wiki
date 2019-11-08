@@ -1,5 +1,5 @@
 - [Home](Home)
- - [eigene Blöcke](eigene-Blöcke)
+ - [SMILE-Blöcke](SMILE-Blöcke)
     - [Neue Blöcke hinzufügen](Blöcke-hinzufügen)
     - [Dynamische Übersetzung](Übersetzung)
  - [GUI Anpassungen](gui-changes)
