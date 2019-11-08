@@ -1,5 +1,5 @@
 - [Home](Home)
- - [eigene Blöcke](custom-blocks)
-    - [Neue Blöcke hinzufügen](add-blocks)
-    - [Dynamische Übersetzung](translate-variables)
+ - [eigene Blöcke](eigene-Blöcke)
+    - [Neue Blöcke hinzufügen](Blöcke-hinzufügen)
+    - [Dynamische Übersetzung](Übersetzung)
  - [GUI Anpassungen](gui-changes)
