@@ -5,5 +5,5 @@ WTF Block?!? Drei Dateien:
 
 Für dynamische Texte innerhalb der Bausteine
 1. /blockly/msg/json/en_ardublockly.json
-2. run build.py
+2. run /blockly/build.py
 
